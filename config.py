@@ -10,7 +10,7 @@ class Config:
 
     @classmethod
     def from_env(cls):
-        bot_token = os.getenv("BOT_TOKEN", "8972036663:AAGhMt7FmoZGYxnN1cVcxbLr01_UqiTi83c").strip()
+        bot_token = os.getenv("BOT_TOKEN", "9156153758:AAG6Q9bxbPFuDZls0wHO_Qb75GXLVAHAJns").strip()
         if not bot_token:
             raise ValueError(
                 "Не задан BOT_TOKEN. Добавьте токен бота в переменные окружения."
